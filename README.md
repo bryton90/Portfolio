@@ -1,25 +1,25 @@
-# 📖 About The Project
+# Bryton Kilonzo — Portfolio
 
-An open-source Next.js portfolio template with a minimalist and modern aesthetic. Perfect for developers and designers looking to quickly build a professional personal website.
+A modern, minimalist personal portfolio website built with Next.js, showcasing professional expertise and project work.
 
-- **What problem does this project solve?** (e.g., It helps developers quickly bootstrap a professional portfolio website.)
-
-- **Who is the target audience?** (e.g., Developers, designers, content creators.)
-
-[Link to Live Demo](https://brytoncodes.vercel.app/)
+**[View Live Demo](https://brytoncodes.vercel.app/)**
 
 ## ✨ Key Features
 
-- ✅ **SEO Optimized:** Built with Next.js's best practices for SEO meta tags and structure.
+- ✅ **SEO Optimized:** Built with Next.js best practices for SEO meta tags and structure.
 - 🚀 **High Performance:** Optimized images and Server-Side Rendering (SSR) for fast page loads.
 - 🎨 **Customizable Theming:** Easily change colors and fonts using Tailwind CSS.
 - 📱 **Fully Responsive:** Works seamlessly on all devices, from mobile to desktop.
+- 💼 **Downloadable CV:** Visitors can download my latest resume directly from the site.
+- 🎬 **Smooth Animations:** Powered by Motion and Swiper for polished UI interactions.
 
 ## 🛠️ Tech Stack
 
-- **Framework:** [Next.js](https://nextjs.org/)
-- **UI Library:** [React](https://reactjs.org/)
+- **Framework:** [Next.js 15](https://nextjs.org/)
+- **UI Library:** [React 19](https://reactjs.org/)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
 - **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Animations:** [Motion](https://motion.dev/) & [Swiper](https://swiperjs.com/)
 - **Deployment:** [Vercel](https://vercel.com/)
 
 ## 🚀 Getting Started
@@ -36,13 +36,13 @@ Follow these steps to set up and run the project locally.
 1.  **Clone the repository:**
 
     ```bash
-    git clone https://github.com/bryton90/portfolio/
+    git clone https://github.com/bryton90/Portfolio.git
     ```
 
 2.  **Navigate to the project directory:**
 
     ```bash
-    cd porfolio-1 or [your-repo-name]
+    cd Portfolio
     ```
 
 3.  **Install dependencies:**
@@ -54,6 +54,7 @@ Follow these steps to set up and run the project locally.
     ```
 
 4.  **Run the development server:**
+
     ```bash
     npm run dev
     # or
@@ -68,7 +69,7 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Click the button below to deploy:
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/[your-github-username]/[your-repo-name])
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/bryton90/Portfolio)
 
 ## 🤝 Contributing
 
@@ -94,11 +95,9 @@ If you find this project helpful and would like to support me, consider buying m
   <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" >
 </a>
 
-
 I'm always looking for interesting people to collaborate with and new ideas to explore. Feel free to reach out!
 <br />
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brytonkilonzo@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bryton90)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bryton-kilonzo-983171170/)
-
